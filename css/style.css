@@ -36,6 +36,8 @@ main { flex: 1; min-width: 0; }
 img { display: block; max-width: 100%; height: auto; }
 svg { width: 1.4rem; height: 1.4rem; flex-shrink: 0; }
 a { color: inherit; text-decoration: none; }
+/* Hide Netlify’s public hosting badge without affecting the store’s own buttons. */
+iframe#nl-badge-frame { display: none !important; }
 /* Highlight text links on pointer hover without adding an underline. */
 :where(a:not(.button, .icon-button), .text-link, .shop-filter-toggle) {
   transition: text-shadow var(--ease);
