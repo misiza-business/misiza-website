@@ -1,0 +1,22 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local editor settings and temporary files
+.idea/
+.vscode/
+*.log
+*.swp
+*.tmp
+*~
+
+# Local tools and environment settings
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Unrelated thumbnails stored in the project folder
+/YouTube Thumbnail - Bahar Meethe.jpg
+/YouTube Thumbnail - Why Did He Snap.jpg
