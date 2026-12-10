@@ -896,6 +896,7 @@
     if (store.upiId.trim()) {
       $("#upi-id").textContent = store.upiId.trim();
       $("#upi-label").textContent = "Misiza UPI ID";
+      $("#qr-placeholder").hidden = true;
       $("#copy-upi").hidden = false;
       $("#copy-upi").addEventListener("click", async () => {
         const copied = await copyText(store.upiId.trim());

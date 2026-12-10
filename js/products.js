@@ -1,8 +1,8 @@
-/* Store settings. Fill in the empty values before sharing the shop with customers. */
+/* Store contact and payment settings. */
 const MISIZA_STORE = {
-  whatsappNumber: "", // International digits only, including 91 for India.
-  supportEmail: "",
-  upiId: "",
+  whatsappNumber: "919540402117", // International digits only, including 91 for India.
+  supportEmail: "misiza.business@gmail.com",
+  upiId: "fk554606@oksbi",
   upiQrImage: "", // Example: "images/upi-qr.png"
   announcement: "Launch collection · Every style under ₹999",
   deliveryText: "Misiza delivers across India. Check delivery fees and estimated arrival with Misiza before paying.",
