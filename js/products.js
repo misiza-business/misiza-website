@@ -5,8 +5,7 @@ const MISIZA_STORE = {
   upiId: "fk554606@oksbi",
   upiQrImage: "", // Example: "images/upi-qr.png"
   announcement: "Launch collection · Every style under ₹999",
-  deliveryText: "Misiza delivers across India. Check delivery fees and estimated arrival with Misiza before paying.",
-  returnsText: "Return terms will be added before launch. Confirm the terms with Misiza when placing your order."
+  deliveryText: "Misiza delivers across India. Check delivery fees and estimated arrival with Misiza before paying."
 };
 
 const MISIZA_CATEGORIES = {

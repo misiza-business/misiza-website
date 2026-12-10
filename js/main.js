@@ -639,7 +639,7 @@
         </div>
         <div class="product-tab-panel" id="delivery-panel" role="tabpanel" aria-labelledby="delivery-tab" tabindex="0" hidden>
           <h2>Delivery &amp; returns</h2>
-          <p>${escapeHtml(store.deliveryText)}</p><a class="text-link" href="contact.html#delivery">Delivery and returns information</a>
+          <p>${escapeHtml(store.deliveryText)}</p><a class="text-link" href="contact.html#returns">Read the return policy</a>
         </div>
         <div class="product-tab-panel" id="reviews-panel" role="tabpanel" aria-labelledby="reviews-tab" tabindex="0" hidden>
           <h2>Customer reviews</h2>${productReviews(reviews)}
@@ -976,7 +976,6 @@
 
   function setupContact() {
     $("[data-delivery]").textContent = store.deliveryText;
-    $("[data-returns]").textContent = store.returnsText;
     const revealOrdering = () => {
       if (location.hash === "#ordering") $("#ordering").open = true;
     };
